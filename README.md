@@ -23,6 +23,10 @@ To segment an image using Global Thresholding, Adaptive Thresholding, and Otsu's
 
 ## 4. Algorithm and Explanation
 
+**Name:** RATNAPALA P
+
+**Register No:** 212225100037
+
 ### Step 1: Import Libraries
 
 Import the required libraries such as OpenCV, NumPy, and Matplotlib.
